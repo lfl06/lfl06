@@ -1,6 +1,7 @@
 <p align="center">
   <img src="banner.svg" alt="Mehmet Esad. Computer Engineering." width="100%">
 </p>
+
 I'm **Mehmet Esad**, a.k.a. **lfl06**. I study computer engineering. I build backend services with Java and Spring Boot, and I use Python to find out how code really behaves on a CPU.
 
 I like work that can be checked: **documented endpoints, raw data next to the results, and steps anyone can repeat.**
