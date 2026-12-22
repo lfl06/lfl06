@@ -8,6 +8,15 @@ I'm **Mehmet Esad**, a.k.a. **lfl06**. I study computer engineering. I build bac
 
 <table>
   <tr>
+    <td colspan="2" valign="top">
+      <a href="https://lfl06.github.io/sort-race/"><img src="card-sort-race.jpg" width="100%" alt="A bored retro computer waves a finish flag while wooden bars run into sorted order"></a>
+      <h3><a href="https://lfl06.github.io/sort-race/">Sort Race</a></h3>
+      Five sorting algorithms, one array, one winner. Pick a lane and find out why the starting order changes everything.
+      <br><br>
+      <a href="https://lfl06.github.io/sort-race/"><b>Play it in your browser →</b></a> &nbsp;&middot;&nbsp; <a href="https://github.com/lfl06/sort-race">Read the code</a>
+    </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/lfl06/cpu-thread-scaling-2026"><img src="card-threads.jpg" width="100%" alt="A bored retro computer times microchips racing on a track"></a>
       <h3><a href="https://github.com/lfl06/cpu-thread-scaling-2026">CPU Thread Scaling</a></h3>
