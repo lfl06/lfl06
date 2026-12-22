@@ -27,7 +27,7 @@ I'm **Mehmet Esad**, a.k.a. **lfl06**. I study computer engineering. I build bac
     <td width="50%" valign="top">
       <a href="https://github.com/lfl06/product-api"><img src="card-api.jpg" width="100%" alt="The same computer hands over a parcel at a post office counter"></a>
       <h3><a href="https://github.com/lfl06/product-api">Product REST API</a></h3>
-      Requests in, products out. A Spring Boot service with search, paging and validation. Tests run on every push.
+      Requests in, products out. A Spring Boot service with PostgreSQL and Docker. Tests run on every push.
       <br><br>
       <a href="https://github.com/lfl06/product-api"><b>See how it works →</b></a>
     </td>
